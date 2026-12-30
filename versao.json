@@ -1,11 +1,12 @@
 {
- "numero": 8,
- "nome": "1.7",
- "arquivo": "Entrelinhas-1.7.apk",
- "tamanho": 2946868,
- "sha256": "1c1afc2cc8f5d8dae1cc1da5caa5dd35d58a6f74dde1fa25d6793948a31a8a76",
+ "numero": 9,
+ "nome": "1.8",
+ "arquivo": "Entrelinhas-1.8.apk",
+ "tamanho": 2946867,
+ "sha256": "16fec9132ea77a1583d0899a0ce71c25ae9ee784d85497b632a26d8aa9b6744b",
  "novidades": [
-  "Botão \"Atualizar\" no alto da página inicial.",
-  "A leitura da IA agora fala com você e conta mais detalhes da memória."
+  "Os tópicos dos objetivos voltam sem marcação a cada dia, e dá para tirar ou acrescentar só hoje ou de vez.",
+  "Os resumos da semana e do mês e as conexões são feitos pela IA do celular, sem abrir o Claude.",
+  "Em \"Como você está hoje?\", manhã, tarde e noite ficam sempre abertos."
  ]
 }
