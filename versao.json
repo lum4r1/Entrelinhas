@@ -1,0 +1,10 @@
+{
+ "numero": 8,
+ "nome": "1.7",
+ "arquivo": "Entrelinhas-1.7.apk",
+ "tamanho": 2946869,
+ "sha256": "12b481d5c52979453db8c88bd880385c16df460bcf4b8b16c51ebb7ace640a95",
+ "novidades": [
+  "Botão \"Atualizar\" no alto da página inicial."
+ ]
+}
