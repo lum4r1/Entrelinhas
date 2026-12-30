@@ -2,9 +2,10 @@
  "numero": 8,
  "nome": "1.7",
  "arquivo": "Entrelinhas-1.7.apk",
- "tamanho": 2946869,
- "sha256": "12b481d5c52979453db8c88bd880385c16df460bcf4b8b16c51ebb7ace640a95",
+ "tamanho": 2946868,
+ "sha256": "1c1afc2cc8f5d8dae1cc1da5caa5dd35d58a6f74dde1fa25d6793948a31a8a76",
  "novidades": [
-  "Botão \"Atualizar\" no alto da página inicial."
+  "Botão \"Atualizar\" no alto da página inicial.",
+  "A leitura da IA agora fala com você e conta mais detalhes da memória."
  ]
 }
