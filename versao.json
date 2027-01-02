@@ -1,12 +1,10 @@
 {
- "numero": 9,
- "nome": "1.8",
- "arquivo": "Entrelinhas-1.8.apk",
- "tamanho": 2946867,
- "sha256": "16fec9132ea77a1583d0899a0ce71c25ae9ee784d85497b632a26d8aa9b6744b",
+ "numero": 10,
+ "nome": "1.9",
+ "arquivo": "Entrelinhas-1.9.apk",
+ "tamanho": 2950964,
+ "sha256": "45fec847f4e7e81d73b611ad0b2742b94d59fc872468f3951bfeefc8e11f3f4f",
  "novidades": [
-  "Os tópicos dos objetivos voltam sem marcação a cada dia, e dá para tirar ou acrescentar só hoje ou de vez.",
-  "Os resumos da semana e do mês e as conexões são feitos pela IA do celular, sem abrir o Claude.",
-  "Em \"Como você está hoje?\", manhã, tarde e noite ficam sempre abertos."
+  "Ajuste na tela de senha da cópia no Google Drive, que ainda não está ligada: os campos ficam vazios e senhas fáceis não são aceitas."
  ]
 }
